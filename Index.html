@@ -1,1 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مترو یاب تهران</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚇 مترو یاب تهران</h1>
+        <p>پیدا کردن مسیر بین ایستگاه‌های مترو</p>
+
+        <label>مبدا:</label>
+        <select id="start">
+            <option value="ترمینال جنوب">ترمینال جنوب</option>
+            <option value="امام خمینی">امام خمینی</option>
+            <option value="تجریش">تجریش</option>
+            <option value="صادقیه">صادقیه</option>
+        </select>
+
+
+        <label>مقصد:</label>
+        <select id="end">
+            <option value="تجریش">تجریش</option>
+            <option value="فرهنگسرا">فرهنگسرا</option>
+            <option value="صادقیه">صادقیه</option>
+            <option value="ترمینال جنوب">ترمینال جنوب</option>
+        </select>
+
+
+        <button onclick="findRoute()">
+            نمایش مسیر
+        </button>
+
+
+        <div id="result">
+            
+        </div>
+
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
